@@ -1,0 +1,8 @@
+#include <windows.h>
+#include "Pitch/StrikeoutAudioResources.h"
+
+IDR_STRIKEOUT_BOARD RCDATA "Assets\\Audio\\strikeout-board.wav"
+IDR_STRIKEOUT_NET RCDATA "Assets\\Audio\\strikeout-net.wav"
+IDR_STRIKEOUT_GROUND RCDATA "Assets\\Audio\\strikeout-ground.wav"
+IDR_STRIKEOUT_PANEL_HIT RCDATA "Assets\\Audio\\strikeout-panel-hit.wav"
+IDR_NEIGHBOR_BAT_CONTACT RCDATA "Assets\\Audio\\bat-normal.wav"

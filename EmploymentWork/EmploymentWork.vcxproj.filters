@@ -1,0 +1,221 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Core">
+      <UniqueIdentifier>{E9C30A65-9551-47F2-B6DF-A34A27499901}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="App">
+      <UniqueIdentifier>{31B4A9E7-E6ED-45D4-AD2F-17AEBA6C931E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scene">
+      <UniqueIdentifier>{C2F62D39-7E17-498A-80C4-3B445815C873}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Rendering">
+      <UniqueIdentifier>{3F9C6824-A444-4A56-AAB9-7C944015BCE2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Pitch">
+      <UniqueIdentifier>{94F62EA0-D891-4D62-9B65-53B86A9F2B77}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders">
+      <UniqueIdentifier>{CE38A192-324D-48E0-8948-EE43BD1504AE}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Pitch\BaseballField.cpp">
+      <Filter>Pitch</Filter>
+    </ClCompile>
+    <ClCompile Include="App\Application.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="App\Game.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="Core\Input.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="App\main.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene\Scene.cpp">
+      <Filter>Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene\SceneManager.cpp">
+      <Filter>Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene\GameObject.cpp">
+      <Filter>Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Rendering\Renderer.cpp">
+      <Filter>Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="Rendering\Camera.cpp">
+      <Filter>Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="Rendering\ObjModel.cpp">
+      <Filter>Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="Pitch\BallPhysics.cpp">
+      <Filter>Pitch</Filter>
+    </ClCompile>
+    <ClCompile Include="Pitch\BattingSystem.cpp">
+      <Filter>Pitch</Filter>
+    </ClCompile>
+    <ClCompile Include="Pitch\PitchAssetCache.cpp">
+      <Filter>Pitch</Filter>
+    </ClCompile>
+    <ClCompile Include="Pitch\PitchCameraController.cpp">
+      <Filter>Pitch</Filter>
+    </ClCompile>
+    <ClCompile Include="Pitch\PitchCatalog.cpp">
+      <Filter>Pitch</Filter>
+    </ClCompile>
+    <ClCompile Include="Pitch\PitchDebugSceneAerodynamics.cpp">
+      <Filter>Pitch</Filter>
+    </ClCompile>
+    <ClCompile Include="Pitch\PitchDebugSceneCamera.cpp">
+      <Filter>Pitch</Filter>
+    </ClCompile>
+    <ClCompile Include="Pitch\PitchDebugSceneCore.cpp">
+      <Filter>Pitch</Filter>
+    </ClCompile>
+    <ClCompile Include="Pitch\PitchDebugSceneHud.cpp">
+      <Filter>Pitch</Filter>
+    </ClCompile>
+    <ClCompile Include="Pitch\PitchDebugSceneSimulation.cpp">
+      <Filter>Pitch</Filter>
+    </ClCompile>
+    <ClCompile Include="Pitch\PitchDebugSceneWorldRender.cpp">
+      <Filter>Pitch</Filter>
+    </ClCompile>
+    <ClCompile Include="Pitch\PitchModeStrategy.cpp">
+      <Filter>Pitch</Filter>
+    </ClCompile>
+    <ClCompile Include="Pitch\PitchScenes.cpp">
+      <Filter>Pitch</Filter>
+    </ClCompile>
+    <ClCompile Include="Pitch\PitchTunnelScene.cpp">
+      <Filter>Pitch</Filter>
+    </ClCompile>
+    <ClCompile Include="Pitch\PitchTargeting.cpp">
+      <Filter>Pitch</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Pitch\BaseballField.h">
+      <Filter>Pitch</Filter>
+    </ClInclude>
+    <ClInclude Include="Pitch\FacilityCloth.h">
+      <Filter>Pitch</Filter>
+    </ClInclude>
+    <ClInclude Include="App\Application.h">
+      <Filter>App</Filter>
+    </ClInclude>
+    <ClInclude Include="App\Game.h">
+      <Filter>App</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\Input.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="App\main.h">
+      <Filter>App</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\Vector3.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\Transform.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene\Scene.h">
+      <Filter>Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene\SceneManager.h">
+      <Filter>Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene\GameObject.h">
+      <Filter>Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Rendering\Renderer.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="Rendering\Camera.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="Rendering\ObjModel.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="Pitch\BallPhysics.h">
+      <Filter>Pitch</Filter>
+    </ClInclude>
+    <ClInclude Include="Pitch\BattingSystem.h">
+      <Filter>Pitch</Filter>
+    </ClInclude>
+    <ClInclude Include="Pitch\PitchAssetCache.h">
+      <Filter>Pitch</Filter>
+    </ClInclude>
+    <ClInclude Include="Pitch\PitchCameraController.h">
+      <Filter>Pitch</Filter>
+    </ClInclude>
+    <ClInclude Include="Pitch\PitchCatalog.h">
+      <Filter>Pitch</Filter>
+    </ClInclude>
+    <ClInclude Include="Pitch\PlayerPitchDescriptions.h">
+      <Filter>Pitch</Filter>
+    </ClInclude>
+    <ClInclude Include="Pitch\PitchDebugScene.h">
+      <Filter>Pitch</Filter>
+    </ClInclude>
+    <ClInclude Include="Pitch\PitchModeStrategy.h">
+      <Filter>Pitch</Filter>
+    </ClInclude>
+    <ClInclude Include="Pitch\PitchScenes.h">
+      <Filter>Pitch</Filter>
+    </ClInclude>
+    <ClInclude Include="Pitch\PitchTunnelTrajectory.h">
+      <Filter>Pitch</Filter>
+    </ClInclude>
+    <ClInclude Include="Pitch\PitchTunnelScene.h">
+      <Filter>Pitch</Filter>
+    </ClInclude>
+    <ClInclude Include="Pitch\PitchTargeting.h">
+      <Filter>Pitch</Filter>
+    </ClInclude>
+    <ClInclude Include="Pitch\PitchVisualConstants.h">
+      <Filter>Pitch</Filter>
+    </ClInclude>
+    <ClInclude Include="Pitch\PitchAimMarker.h">
+      <Filter>Pitch</Filter>
+    </ClInclude>
+    <ClInclude Include="Pitch\PlayAudio.h">
+      <Filter>Pitch</Filter>
+    </ClInclude>
+    <ClInclude Include="Pitch\StrikeoutAudio.h">
+      <Filter>Pitch</Filter>
+    </ClInclude>
+    <ClInclude Include="Pitch\StrikeoutAudioResources.h">
+      <Filter>Pitch</Filter>
+    </ClInclude>
+    <ClInclude Include="Pitch\StrikeoutBoard.h">
+      <Filter>Pitch</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Pitch\StrikeoutAudio.cpp">
+      <Filter>Pitch</Filter>
+    </ClCompile>
+    <ResourceCompile Include="StrikeoutAudio.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="RockTextured3D.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Simple3D.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="SunLighting.hlsli">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Sprite.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+  </ItemGroup>
+</Project>
